@@ -1,3 +1,5 @@
+![Enterprise Procurement Intelligence](assets/cover.png)
+
 # Enterprise Procurement Intelligence
 
 A Python + SQL project designed to simulate enterprise procurement workflows, process analytics, compliance monitoring, and anomaly detection on large-scale relational datasets.
